@@ -147,6 +147,7 @@
   .outlet .sig{margin-top:8px;font-family:Georgia,serif;font-style:italic;color:var(--cargo);font-size:.82rem}
   .outlet .hours{margin-top:10px;font-family:Arial,sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--wave);display:flex;align-items:flex-start;gap:6px}
   .outlet .hours .th{font-size:.88em;letter-spacing:0;text-transform:none;color:var(--cargo);margin-top:3px}
+  .outlet .hours + .hours{margin-top:4px}
   .outlet-menu-btn{display:inline-block;margin-top:14px;font-family:Arial,sans-serif;font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--midnight);border:1.5px solid var(--midnight);border-radius:30px;padding:6px 12px;text-decoration:none;transition:background .2s,color .2s;white-space:nowrap}
   .outlet-menu-btn:hover{background:var(--midnight);color:var(--pavement)}
   .outlet-btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -175,6 +176,48 @@
   .fac-card .acts{margin-top:14px;display:flex;flex-direction:column;gap:5px}
   .fac-card .act-item{font-family:Arial,sans-serif;font-size:.65rem;color:rgba(42,46,61,.55);letter-spacing:.04em;padding-left:14px;position:relative;line-height:1.5}
   .fac-card .act-item::before{content:'—';position:absolute;left:0;color:var(--spark)}
+  /* Festive */
+  .fest-early{display:inline-block;background:var(--spark);color:var(--midnight);font-family:Arial,sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-radius:30px;margin:-6px 0 24px;line-height:1.5}
+  .fest-early .th{display:block;margin:2px 0 0;font-size:.95em;letter-spacing:0;text-transform:none;color:var(--midnight);font-weight:600}
+  .fest-group{display:grid;grid-template-columns:230px 1fr;gap:10px 28px;align-items:start;margin-bottom:38px}
+  .fest-group-title{grid-column:1/-1;font-family:Arial,sans-serif;font-size:1.05rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--midnight)}
+  .fest-group-title .th{font-size:.82em;letter-spacing:0;text-transform:none}
+  .fest-poster img{width:100%;height:auto;border-radius:14px;box-shadow:0 14px 34px -18px rgba(42,46,61,.55)}
+  .fest-events{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .fest-card{background:#fff;border-radius:16px;padding:22px 22px 18px;box-shadow:0 2px 16px rgba(42,46,61,.08)}
+  .fest-card.wide{grid-column:1/-1}
+  .fest-card .when{font-family:Arial,sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--wave);line-height:1.5}
+  .fest-card .when .th{letter-spacing:0;text-transform:none;font-size:.95em;margin-top:2px}
+  .fest-card .name{font-family:Arial,sans-serif;font-size:1.02rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--midnight);margin:8px 0 4px;line-height:1.25}
+  .fest-card .name .th{font-size:.82em;letter-spacing:0;text-transform:none;font-weight:600}
+  .fest-rows{margin-top:12px}
+  .fest-row{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .fest-label{font-family:Arial,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--midnight);line-height:1.4}
+  .fest-label .th{font-size:.95em;letter-spacing:0;text-transform:none;font-weight:600}
+  .fest-desc{font-family:Georgia,serif;font-size:.8rem;color:rgba(42,46,61,.65);line-height:1.5;margin-top:3px}
+  .fest-desc .th{font-size:.95em}
+  .fest-price{font-family:Arial,sans-serif;font-size:1.02rem;font-weight:700;color:var(--midnight);text-align:right;white-space:nowrap}
+  .fest-regular{display:block;font-size:.64rem;font-weight:400;letter-spacing:.04em;color:rgba(42,46,61,.55);text-decoration:line-through;margin-top:2px}
+  .fest-card.tiers .fest-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:0 20px}
+  .fest-card.tiers .fest-row{display:flex;flex-direction:column;gap:4px}
+  .fest-card.tiers .fest-row>div:first-child{display:contents}
+  .fest-card.tiers .fest-label{order:1}
+  .fest-card.tiers .fest-price{order:2;text-align:left}
+  .fest-card.tiers .fest-desc{order:3}
+  .fest-note{font-family:Georgia,serif;font-size:.82rem;color:rgba(42,46,61,.7);font-style:italic;margin-top:4px}
+  .fest-note .th{font-style:normal;font-size:.95em}
+  .fest-kids{font-family:Arial,sans-serif;font-size:.64rem;letter-spacing:.03em;color:rgba(42,46,61,.6);margin-top:8px;padding-top:10px;border-top:1px solid var(--line);line-height:1.5}
+  .fest-kids .th{letter-spacing:0;font-size:.95em}
+  .fest-reserve{margin:6px 0 0;padding:20px 22px;background:var(--midnight);color:var(--pavement);border-radius:16px;font-family:Arial,sans-serif;font-size:.78rem;line-height:1.7;display:flex;flex-direction:column;gap:2px}
+  .fest-reserve strong{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--spark)}
+  .fest-reserve a{color:var(--pavement)}
+  .fest-tax{font-size:.68rem;color:rgba(245,243,240,.65);margin-top:4px}
+  .fest-reserve .th{color:rgba(245,243,240,.75);display:inline;margin-left:6px}
+  .fest-cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:28px}
+  .fest-dl{display:inline-flex;align-items:center;gap:8px;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;font-weight:700;color:var(--midnight);border:2px solid var(--midnight);border-radius:40px;padding:14px 34px;text-decoration:none;transition:background .2s,color .2s}
+  .fest-dl:hover{background:var(--midnight);color:var(--pavement)}
+  @media(max-width:900px){.fest-group{grid-template-columns:1fr}.fest-poster{max-width:240px}.fest-card.tiers .fest-rows{grid-template-columns:1fr}}
+  @media(max-width:620px){.fest-events{grid-template-columns:1fr}}
   /* Entertainment */
   .ent-note{font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.08em;color:rgba(42,46,61,.62);margin:-8px 0 20px}
   .ent-note .th{display:inline;margin-left:8px;letter-spacing:0;color:rgba(79,74,6,.85)}
@@ -771,6 +814,10 @@
         <a class="subhead-cta" href="https://www.marriott.com/en-us/hotels/hktbr-renaissance-phuket-resort-and-spa/dining/" target="_blank" rel="noopener">View All Dining →<span class="th">ดูร้านอาหารทั้งหมด</span></a>
       </div>
     <div class="outlet-grid" id="outlet-grid"></div>
+    <div class="subhead-row reveal">
+        <div class="subhead">Festive Celebrations 2026 · เทศกาลแห่งความสุข</div>
+      </div>
+    <div id="festive"></div>
     <div class="rooms-cta-row reveal">
       <a class="rooms-cta-btn" href="https://taptastego.com/HKTBR/content/standard/4bbe6cec-eb47-4813-a588-fdc96b0ca9c3/" target="_blank" rel="noopener">Dining, Spa &amp; Recreation Offers →<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">โปรโมชั่นอาหาร สปา และกิจกรรม</span></a>
     </div>
@@ -782,7 +829,7 @@
     <div class="subhead-row reveal">
         <div class="subhead">Entertainment · ความบันเทิง</div>
       </div>
-    <p class="ent-note reveal">Schedule for 20 – 31 October 2026<span class="th">ตารางการแสดงวันที่ 20 – 31 ตุลาคม 2569</span></p>
+    <p class="ent-note reveal">Schedule for November 2026 · Subject to change without prior notice<span class="th">ตารางการแสดงเดือนพฤศจิกายน 2569 · อาจมีการเปลี่ยนแปลงโดยไม่ต้องแจ้งให้ทราบล่วงหน้า</span></p>
     <div class="ent-grid" id="entertainment-grid"></div>
     <div class="rooms-cta-row reveal">
       <a class="rooms-cta-btn" href="https://marrstar.box.com/s/u9bchc12yvq1ezzxyk706v0px9oscm52" target="_blank" rel="noopener">View Full Entertainment Schedule →<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">ดูตารางการแสดงทั้งหมด</span></a>

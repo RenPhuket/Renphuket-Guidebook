@@ -83,8 +83,10 @@ const CONTENT = {
       body_th: "เริ่มต้นวันใหม่ด้วยเมนูอาหารเช้าแบบเต็มอิ่ม ทั้งอาหารนานาชาติแสนอร่อย เมนูไทยต้นตำรับ และเมนูยอดนิยมจากทั่วโลก",
       sig_en: "Signature: Bigomoi Pancake",
       sig_th: "เมนูแนะนำ: แพนเค้กบิโกมอย",
-      hours_en: "Everyday · 7:00 AM – 11:00 AM",
-      hours_th: "ทุกวัน · 07:00 – 11:00",
+      hours_en: "Everyday · Breakfast 7:00 AM – 11:00 AM",
+      hours_th: "ทุกวัน · อาหารเช้า 07:00 – 11:00",
+      hours2_en: "Dinner 6:00 PM – 11:00 PM",
+      hours2_th: "อาหารเย็น 18:00 – 23:00",
     },
     {
       id: "lounge",
@@ -169,8 +171,8 @@ const CONTENT = {
       name: "Quan Spa",
       body_en: "A tranquil spa blending traditional techniques with modern wellness — massages, facials, and sound healing with Spa Manager Khun Miki.",
       body_th: "สปาบรรยากาศผ่อนคลาย ผสานศาสตร์ดั้งเดิมกับเวลเนสสมัยใหม่ Sound Healing โดยผู้จัดการสปา คุณมิกิ",
-      hours_en: "Everyday · 10:00 AM – 8:00 PM",
-      hours_th: "ทุกวัน · 10:00 – 20:00",
+      hours_en: "Everyday · 10:00 AM – 10:00 PM",
+      hours_th: "ทุกวัน · 10:00 – 22:00",
       menu_url: "https://marrstar.ent.box.com/s/uime33r9n6704e8hi2sd8ceyn1zbobll",
       acts: [
         "Sound healing with Khun Miki · Sound Healing โดยคุณมิกิ",
@@ -180,6 +182,114 @@ const CONTENT = {
       ],
     },
   ],
+
+  // ── FESTIVE 2026 ─────────────────────────────────────────────
+  // From "HKTBR - FESTIVE OFFER 2026" (2 pages). Prices are in THB, per adult, plus ++.
+  // Early bird: save up to 15% when booked by 30 November 2026. After that date, show the
+  // regular prices only (or hide this section).
+
+  festive: {
+    early_en: "Early Bird Offer · Save up to 15% · Book by 30 November 2026",
+    early_th: "ข้อเสนอ Early Bird ประหยัดสูงสุด 15% จองภายในวันที่ 30 พฤศจิกายน 2569",
+    flyer_url: "downloads/HKTBR-Festive-Offer-2026.pdf",
+    flyer_label: "Download Flyer",
+    flyer_label_th: "ดาวน์โหลดแผ่นพับ",
+    landing_url: "https://www.marriott.com/en-us/hotels/hktbr-renaissance-phuket-resort-and-spa/experiences/holidays/",
+    landing_label: "View Festive Offers",
+    landing_label_th: "ดูข้อเสนอเทศกาล",
+    reserve_en: "Reserve your table",
+    reserve_th: "จองโต๊ะอาหาร",
+    phone: "+66 (0) 76 363 999",
+    email: "phuketdining@renaissancehotels.com",
+    tax_en: "Prices are subject to 10% service charge and 7% government tax.",
+    tax_th: "ราคาอาจมีค่าบริการ 10% และภาษีรัฐบาล 7%",
+    groups: [
+      {
+        id: "christmas",
+        title_en: "The Joy of Christmas",
+        title_th: "ความสุขแห่งเทศกาลคริสต์มาส",
+        poster: "images/festive-christmas.jpg",
+        poster_alt: "Festive flyer: The Joy of Christmas, with early bird prices for Christmas Eve and Christmas Day",
+        events: [
+          {
+            name_en: "Christmas Eve BBQ Under the Stars",
+            name_th: "คริสต์มาสอีฟ บาร์บีคิวใต้แสงดาว",
+            when_en: "December 24, 2026 · 6:00 PM – 10:00 PM · Beach Lawn",
+            when_th: "24 ธันวาคม 2569 · 18:00 – 22:00 น. · Beach Lawn",
+            rows: [
+              { label_en: "International Buffet", label_th: "บุฟเฟต์นานาชาติ", desc_en: "Includes unlimited soft drinks", desc_th: "รวมน้ำอัดลมไม่อั้น", price: "2,599", regular: "2,999" },
+              { label_en: "Beverage Package", label_th: "แพ็กเกจเครื่องดื่ม", desc_en: "Free-flow beers, wines, sparkling wine and selected alcoholic beverages", desc_th: "เบียร์ ไวน์ สปาร์กลิงไวน์ และเครื่องดื่มแอลกอฮอล์ที่เลือกสรร แบบไม่อั้น", price: "999" },
+            ],
+            kids_en: "Prices per adult · Children (6–11 years): THB 1,499++ · Under 6 years: complimentary",
+            kids_th: "ราคาต่อผู้ใหญ่ 1 ท่าน · เด็ก (6–11 ปี): 1,499++ บาท · ต่ำกว่า 6 ปี: ฟรี",
+          },
+          {
+            name_en: "Christmas Beachfront Market",
+            name_th: "ตลาดริมชายหาดคริสต์มาส",
+            when_en: "December 25, 2026 · 5:00 PM – 9:00 PM · Beach Lawn",
+            when_th: "25 ธันวาคม 2569 · 17:00 – 21:00 น. · Beach Lawn",
+            rows: [
+              { label_en: "Buffet", label_th: "บุฟเฟต์", desc_en: "Includes unlimited soft drinks", desc_th: "รวมน้ำอัดลมไม่อั้น", price: "2,399", regular: "2,799" },
+              { label_en: "Beverage Package", label_th: "แพ็กเกจเครื่องดื่ม", desc_en: "Free-flow beers, wines, sparkling wine and selected alcoholic beverages", desc_th: "เบียร์ ไวน์ สปาร์กลิงไวน์ และเครื่องดื่มแอลกอฮอล์ที่เลือกสรร แบบไม่อั้น", price: "1,250" },
+            ],
+            kids_en: "Prices per adult · Children (6–11 years): THB 1,399++ · Under 6 years: complimentary",
+            kids_th: "ราคาต่อผู้ใหญ่ 1 ท่าน · เด็ก (6–11 ปี): 1,399++ บาท · ต่ำกว่า 6 ปี: ฟรี",
+          },
+        ],
+      },
+      {
+        id: "nye",
+        title_en: "Gatsby's Sparkling Celebrations · New Year's Eve",
+        title_th: "งานฉลองส่งท้ายปี สไตล์ Gatsby",
+        poster: "images/festive-nye.jpg",
+        poster_alt: "Festive flyer: 2027 Gatsby's Sparkling Celebrations, New Year's Eve at Renaissance Phuket Resort & Spa",
+        events: [
+          {
+            wide: true,
+            name_en: "Golden Gatsby Gala Dinner & Countdown Party",
+            name_th: "กาล่าดินเนอร์และเคาท์ดาวน์ปาร์ตี้ Golden Gatsby",
+            when_en: "December 31, 2026 · From 7:00 PM until late · Beach Lawn",
+            when_th: "31 ธันวาคม 2569 · เริ่ม 19:00 น. จนถึงดึก · Beach Lawn",
+            rows: [
+              { label_en: "Classic", label_th: "Classic", desc_en: "Includes soft drinks", desc_th: "รวมน้ำอัดลม", price: "8,999", regular: "9,899" },
+              { label_en: "Deluxe", label_th: "Deluxe", desc_en: "Includes free-flow beers, wines, spirits and classic cocktails", desc_th: "รวมเบียร์ ไวน์ สุรา และคลาสสิกค็อกเทลแบบไม่อั้น", price: "11,899", regular: "12,899" },
+              { label_en: "Premium", label_th: "Premium", desc_en: "Includes free-flow beers, wines, spirits, classic cocktails and champagne", desc_th: "รวมเบียร์ ไวน์ สุรา คลาสสิกค็อกเทล และแชมเปญแบบไม่อั้น", price: "15,899", regular: "16,899" },
+            ],
+            kids_en: "Prices per adult · Children (6–11 years): THB 4,950++ · Under 6 years: complimentary",
+            kids_th: "ราคาต่อผู้ใหญ่ 1 ท่าน · เด็ก (6–11 ปี): 4,950++ บาท · ต่ำกว่า 6 ปี: ฟรี",
+          },
+          {
+            name_en: "Four-Region Thai Dinner at Takieng",
+            name_th: "ดินเนอร์อาหารไทย 4 ภาค ที่ Takieng",
+            when_en: "December 31, 2026",
+            when_th: "31 ธันวาคม 2569",
+            rows: [
+              { label_en: "First seating · 5:00 PM – 8:00 PM", label_th: "รอบแรก · 17:00 – 20:00 น.", price: "4,499", regular: "4,999" },
+              { label_en: "Second seating · 9:00 PM – midnight", label_th: "รอบสอง · 21:00 – เที่ยงคืน", price: "6,299", regular: "6,999" },
+            ],
+            note_en: "4-course set menu, local beers and Thai wines",
+            note_th: "เซ็ตเมนู 4 คอร์ส เบียร์ท้องถิ่น และไวน์ไทย",
+            kids_en: "Prices per adult · Children can dine with parents or order from the kids menu",
+            kids_th: "ราคาต่อผู้ใหญ่ 1 ท่าน · เด็กรับประทานร่วมกับผู้ปกครอง หรือสั่งจากเมนูเด็กได้",
+          },
+          {
+            name_en: "Japanese Tasting Dinner at Yunami",
+            name_th: "ดินเนอร์เทสติ้งเมนูญี่ปุ่น ที่ Yunami",
+            when_en: "December 31, 2026",
+            when_th: "31 ธันวาคม 2569",
+            rows: [
+              { label_en: "First seating · 5:30 PM – 8:30 PM", label_th: "รอบแรก · 17:30 – 20:30 น.", price: "6,799", regular: "7,899" },
+              { label_en: "Second seating · 9:30 PM – 12:30 AM", label_th: "รอบสอง · 21:30 – 00:30 น.", price: "7,599", regular: "8,899" },
+            ],
+            note_en: "6-course set menu including premium seafood funamori with sake pairing",
+            note_th: "เซ็ตเมนู 6 คอร์ส รวมซีฟู้ดฟุนาโมริระดับพรีเมียมพร้อมสาเกคู่อาหาร",
+            kids_en: "Prices per adult · Children can dine with parents or order from the kids menu",
+            kids_th: "ราคาต่อผู้ใหญ่ 1 ท่าน · เด็กรับประทานร่วมกับผู้ปกครอง หรือสั่งจากเมนูเด็กได้",
+          },
+        ],
+      },
+    ],
+  },
 
   // ── ENTERTAINMENT ────────────────────────────────────────────
   // Schedule from the Entertainment Calendar, 20 – 31 October 2026.
@@ -207,7 +317,7 @@ const CONTENT = {
       name_en: "Thai Dance Show",
       name_th: "โชว์ระบำไทย",
       times: [
-        { en: "Monday · 7:00 PM – 7:45 PM", th: "วันจันทร์ · 19:00 – 19:45" },
+        { en: "Monday · 7:00 PM – 7:20 PM", th: "วันจันทร์ · 19:00 – 19:20" },
       ],
     },
     {
@@ -218,8 +328,7 @@ const CONTENT = {
       name_en: "DJ",
       name_th: "ดีเจ",
       times: [
-        { en: "Tuesday · 2:00 PM – 6:00 PM", th: "วันอังคาร · 14:00 – 18:00" },
-        { en: "Thursday · 3:00 PM – 7:00 PM", th: "วันพฤหัสบดี · 15:00 – 19:00" },
+        { en: "Tuesday & Thursday · 3:00 PM – 7:00 PM", th: "วันอังคารและวันพฤหัสบดี · 15:00 – 19:00" },
         { en: "Sunday · 6:00 PM – 10:00 PM", th: "วันอาทิตย์ · 18:00 – 22:00" },
       ],
     },
@@ -227,15 +336,13 @@ const CONTENT = {
       id: "duo-band",
       image: "images/ent-duo-band.jpg",
       image_alt: "Two musicians playing bass and electric guitars",
-      tag_en: "Sand Box Beachfront Bar & Eatery · Beach Lawn",
+      tag_en: "Loca Vore · Sand Box · Beach Lawn",
       name_en: "Duo Band",
       name_th: "วงดนตรีดูโอ",
       times: [
-        { en: "Tuesday · 6:30 PM – 9:30 PM", th: "วันอังคาร · 18:30 – 21:30" },
-        { en: "Wednesday · 7:15 PM – 10:00 PM", th: "วันพุธ · 19:15 – 22:00" },
-        { en: "Thursday · 7:15 PM – 10:00 PM", th: "วันพฤหัสบดี · 19:15 – 22:00" },
+        { en: "Wednesday & Saturday · 7:15 PM – 10:00 PM · Loca Vore", th: "วันพุธและวันเสาร์ · 19:15 – 22:00 · Loca Vore" },
+        { en: "Tuesday & Thursday · 7:15 PM – 10:00 PM · Sand Box", th: "วันอังคารและวันพฤหัสบดี · 19:15 – 22:00 · Sand Box" },
         { en: "Friday · 7:15 PM – 10:00 PM · Beach Lawn", th: "วันศุกร์ · 19:15 – 22:00 · Beach Lawn" },
-        { en: "Saturday · 7:15 PM – 10:00 PM", th: "วันเสาร์ · 19:15 – 22:00" },
       ],
     },
   ],
@@ -305,15 +412,6 @@ const CONTENT = {
     },
     {
       num: "09",
-      image: "images/navigator-hidden-gem.jpg",
-      image_alt: "Navigator-led watermelon farm experience",
-      en: "A Navigator leads the way by bike to a hidden watermelon farm near Phru Jeh Son Lake — harvest by hand, turn it into a fresh smoothie and jam back at the hotel, then unwind with a 30-minute Watermelon Body Scrub.",
-      th: "เนวิเกเตอร์พาปั่นจักรยานไปยังไร่แตงโมที่ซ่อนตัวอยู่ใกล้ทะเลสาบพรุเจ๊ะซัน เก็บเกี่ยวด้วยมือของคุณเอง แล้วนำกลับมาทำสมูทตี้และแยมแตงโมที่โรงแรม ปิดท้ายด้วยทรีทเมนต์ Watermelon Body Scrub 30 นาที",
-      cta_url: "https://marrstar.box.com/s/s2yj4jjvpmyoj95igbgd91gqfdkcrd6v",
-      cta_label: "View Flyer →",
-    },
-    {
-      num: "10",
       image: "images/navigator-market-to-table.jpg",
       image_alt: "Good Travel Market to Table experience",
       en: "Follow our Navigator and Chef from the local Talat Ching Pla market to Baan Ar Jor Museum, then into a hands-on Thai cooking class — a half-day journey through Mai Khao's food, culture, and community.",
@@ -350,6 +448,7 @@ function buildOutletCard(o) {
       ${o.sig_en ? `<div class="sig">${o.sig_en}<span class="th">${o.sig_th}</span></div>` : ''}
       ${acts}
       ${o.hours_en ? `<div class="hours"><span>${o.hours_en}<span class="th">${o.hours_th}</span></span></div>` : ''}
+      ${o.hours2_en ? `<div class="hours"><span>${o.hours2_en}<span class="th">${o.hours2_th}</span></span></div>` : ''}
       ${(o.website_url || o.menu_url || o.book_url) ? `<div class="outlet-btn-row">
         ${o.website_url ? `<a class="outlet-menu-btn" href="${o.website_url}" target="_blank" rel="noopener">Website →</a>` : ''}
         ${o.menu_url ? `<a class="outlet-menu-btn" href="${o.menu_url}" target="_blank" rel="noopener">Menu →</a>` : ''}
@@ -379,6 +478,36 @@ function buildFacCard(o) {
       ${o.menu_url ? `<a class="outlet-menu-btn" href="${o.menu_url}" target="_blank" rel="noopener">${o.menu_label || 'View Menu →'}</a>` : ''}
     </div>
   </div>`;
+}
+
+function buildFestive(f) {
+  const row = r => `<div class="fest-row">
+      <div><div class="fest-label">${r.label_en}${r.label_th && r.label_th !== r.label_en ? `<span class="th">${r.label_th}</span>` : ''}</div>
+        ${r.desc_en ? `<p class="fest-desc">${r.desc_en}<span class="th">${r.desc_th}</span></p>` : ''}</div>
+      <div class="fest-price">THB ${r.price}++${r.regular ? `<span class="fest-regular">Regular THB ${r.regular}++</span>` : ''}</div>
+    </div>`;
+  const event = e => `<div class="fest-card${e.wide ? ' wide tiers' : ''}">
+      <div class="when">${e.when_en}<span class="th">${e.when_th}</span></div>
+      <h4 class="name">${e.name_en}<span class="th">${e.name_th}</span></h4>
+      <div class="fest-rows">${e.rows.map(row).join('')}</div>
+      ${e.note_en ? `<p class="fest-note">${e.note_en}<span class="th">${e.note_th}</span></p>` : ''}
+      <p class="fest-kids">${e.kids_en}<span class="th">${e.kids_th}</span></p>
+    </div>`;
+  const group = g => `<div class="fest-group reveal">
+      <h3 class="fest-group-title">${g.title_en}<span class="th">${g.title_th}</span></h3>
+      <div class="fest-poster"><img src="${g.poster}" alt="${g.poster_alt}" loading="lazy"></div>
+      <div class="fest-events">${g.events.map(event).join('')}</div>
+    </div>`;
+  return `<div class="fest-early reveal">${f.early_en}<span class="th">${f.early_th}</span></div>
+    ${f.groups.map(group).join('')}
+    <div class="fest-reserve reveal"><strong>${f.reserve_en} · ${f.reserve_th}</strong>
+      <span><a href="tel:${f.phone.replace('(0)', '').replace(/[^+\d]/g, '')}">${f.phone}</a> · <a href="mailto:${f.email}">${f.email}</a></span>
+      <span class="fest-tax">${f.tax_en}<span class="th">${f.tax_th}</span></span>
+    </div>
+    <div class="fest-cta reveal">
+      <a class="rooms-cta-btn" href="${f.landing_url}" target="_blank" rel="noopener">${f.landing_label} →<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">${f.landing_label_th}</span></a>
+      <a class="fest-dl" href="${f.flyer_url}" download>${f.flyer_label} ↓<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">${f.flyer_label_th}</span></a>
+    </div>`;
 }
 
 function buildEntCard(o) {
@@ -411,6 +540,10 @@ document.addEventListener('DOMContentLoaded', function () {
   // Render facilities
   const facGrid = document.getElementById('facility-grid');
   if (facGrid) facGrid.innerHTML = CONTENT.facilities.map(o => buildFacCard(o)).join('');
+
+  // Render festive
+  const festEl = document.getElementById('festive');
+  if (festEl && CONTENT.festive) festEl.innerHTML = buildFestive(CONTENT.festive);
 
   // Render entertainment
   const entGrid = document.getElementById('entertainment-grid');
