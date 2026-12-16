@@ -184,13 +184,13 @@ const CONTENT = {
   ],
 
   // ── FESTIVE 2026 ─────────────────────────────────────────────
-  // From "HKTBR - FESTIVE OFFER 2026" (2 pages). Prices are in THB, per adult, plus ++.
-  // Early bird: save up to 15% when booked by 30 November 2026. After that date, show the
-  // regular prices only (or hide this section).
+  // From "HKTBR - Festive Offer 2026" (4-page A5 flyer, supplied 16 December 2026).
+  // Prices are in THB, per adult, plus ++. The early bird offer (book by 30 November 2026)
+  // has ended, so only regular prices are shown. The old poster images carried early bird
+  // prices and are not linked. To show poster images again, add poster / poster_alt to each group.
+  // Each event has a book_url (SevenRooms short link) that draws a "Book Table" button.
 
   festive: {
-    early_en: "Early Bird Offer · Save up to 15% · Book by 30 November 2026",
-    early_th: "ข้อเสนอ Early Bird ประหยัดสูงสุด 15% จองภายในวันที่ 30 พฤศจิกายน 2569",
     flyer_url: "downloads/HKTBR-Festive-Offer-2026.pdf",
     flyer_label: "Download Flyer",
     flyer_label_th: "ดาวน์โหลดแผ่นพับ",
@@ -208,16 +208,15 @@ const CONTENT = {
         id: "christmas",
         title_en: "The Joy of Christmas",
         title_th: "ความสุขแห่งเทศกาลคริสต์มาส",
-        poster: "images/festive-christmas.jpg",
-        poster_alt: "Festive flyer: The Joy of Christmas, with early bird prices for Christmas Eve and Christmas Day",
         events: [
           {
             name_en: "Christmas Eve BBQ Under the Stars",
             name_th: "คริสต์มาสอีฟ บาร์บีคิวใต้แสงดาว",
+            book_url: "https://sevn.ly/xBcc2I6e",
             when_en: "December 24, 2026 · 6:00 PM – 10:00 PM · Beach Lawn",
             when_th: "24 ธันวาคม 2569 · 18:00 – 22:00 น. · Beach Lawn",
             rows: [
-              { label_en: "International Buffet", label_th: "บุฟเฟต์นานาชาติ", desc_en: "Includes unlimited soft drinks", desc_th: "รวมน้ำอัดลมไม่อั้น", price: "2,599", regular: "2,999" },
+              { label_en: "International Buffet", label_th: "บุฟเฟต์นานาชาติ", desc_en: "Includes unlimited soft drinks", desc_th: "รวมน้ำอัดลมไม่อั้น", price: "2,999" },
               { label_en: "Beverage Package", label_th: "แพ็กเกจเครื่องดื่ม", desc_en: "Free-flow beers, wines, sparkling wine and selected alcoholic beverages", desc_th: "เบียร์ ไวน์ สปาร์กลิงไวน์ และเครื่องดื่มแอลกอฮอล์ที่เลือกสรร แบบไม่อั้น", price: "999" },
             ],
             kids_en: "Prices per adult · Children (6–11 years): THB 1,499++ · Under 6 years: complimentary",
@@ -226,10 +225,11 @@ const CONTENT = {
           {
             name_en: "Christmas Beachfront Market",
             name_th: "ตลาดริมชายหาดคริสต์มาส",
+            book_url: "https://sevn.ly/xDrWRukJ",
             when_en: "December 25, 2026 · 5:00 PM – 9:00 PM · Beach Lawn",
             when_th: "25 ธันวาคม 2569 · 17:00 – 21:00 น. · Beach Lawn",
             rows: [
-              { label_en: "Buffet", label_th: "บุฟเฟต์", desc_en: "Includes unlimited soft drinks", desc_th: "รวมน้ำอัดลมไม่อั้น", price: "2,399", regular: "2,799" },
+              { label_en: "Buffet", label_th: "บุฟเฟต์", desc_en: "Includes unlimited soft drinks", desc_th: "รวมน้ำอัดลมไม่อั้น", price: "2,799" },
               { label_en: "Beverage Package", label_th: "แพ็กเกจเครื่องดื่ม", desc_en: "Free-flow beers, wines, sparkling wine and selected alcoholic beverages", desc_th: "เบียร์ ไวน์ สปาร์กลิงไวน์ และเครื่องดื่มแอลกอฮอล์ที่เลือกสรร แบบไม่อั้น", price: "1,250" },
             ],
             kids_en: "Prices per adult · Children (6–11 years): THB 1,399++ · Under 6 years: complimentary",
@@ -241,19 +241,18 @@ const CONTENT = {
         id: "nye",
         title_en: "Gatsby's Sparkling Celebrations · New Year's Eve",
         title_th: "งานฉลองส่งท้ายปี สไตล์ Gatsby",
-        poster: "images/festive-nye.jpg",
-        poster_alt: "Festive flyer: 2027 Gatsby's Sparkling Celebrations, New Year's Eve at Renaissance Phuket Resort & Spa",
         events: [
           {
             wide: true,
             name_en: "Golden Gatsby Gala Dinner & Countdown Party",
             name_th: "กาล่าดินเนอร์และเคาท์ดาวน์ปาร์ตี้ Golden Gatsby",
+            book_url: "https://sevn.ly/xDqvs3Ns",
             when_en: "December 31, 2026 · From 7:00 PM until late · Beach Lawn",
             when_th: "31 ธันวาคม 2569 · เริ่ม 19:00 น. จนถึงดึก · Beach Lawn",
             rows: [
-              { label_en: "Classic", label_th: "Classic", desc_en: "Includes soft drinks", desc_th: "รวมน้ำอัดลม", price: "8,999", regular: "9,899" },
-              { label_en: "Deluxe", label_th: "Deluxe", desc_en: "Includes free-flow beers, wines, spirits and classic cocktails", desc_th: "รวมเบียร์ ไวน์ สุรา และคลาสสิกค็อกเทลแบบไม่อั้น", price: "11,899", regular: "12,899" },
-              { label_en: "Premium", label_th: "Premium", desc_en: "Includes free-flow beers, wines, spirits, classic cocktails and champagne", desc_th: "รวมเบียร์ ไวน์ สุรา คลาสสิกค็อกเทล และแชมเปญแบบไม่อั้น", price: "15,899", regular: "16,899" },
+              { label_en: "Classic", label_th: "Classic", desc_en: "Includes soft drinks", desc_th: "รวมน้ำอัดลม", price: "9,899" },
+              { label_en: "Deluxe", label_th: "Deluxe", desc_en: "Includes free-flow beers, wines, spirits and classic cocktails", desc_th: "รวมเบียร์ ไวน์ สุรา และคลาสสิกค็อกเทลแบบไม่อั้น", price: "12,899" },
+              { label_en: "Premium", label_th: "Premium", desc_en: "Includes free-flow beers, wines, spirits, classic cocktails and champagne", desc_th: "รวมเบียร์ ไวน์ สุรา คลาสสิกค็อกเทล และแชมเปญแบบไม่อั้น", price: "16,899" },
             ],
             kids_en: "Prices per adult · Children (6–11 years): THB 4,950++ · Under 6 years: complimentary",
             kids_th: "ราคาต่อผู้ใหญ่ 1 ท่าน · เด็ก (6–11 ปี): 4,950++ บาท · ต่ำกว่า 6 ปี: ฟรี",
@@ -261,11 +260,12 @@ const CONTENT = {
           {
             name_en: "Four-Region Thai Dinner at Takieng",
             name_th: "ดินเนอร์อาหารไทย 4 ภาค ที่ Takieng",
+            book_url: "https://sevn.ly/x45uIZ7e",
             when_en: "December 31, 2026",
             when_th: "31 ธันวาคม 2569",
             rows: [
-              { label_en: "First seating · 5:00 PM – 8:00 PM", label_th: "รอบแรก · 17:00 – 20:00 น.", price: "4,499", regular: "4,999" },
-              { label_en: "Second seating · 9:00 PM – midnight", label_th: "รอบสอง · 21:00 – เที่ยงคืน", price: "6,299", regular: "6,999" },
+              { label_en: "First seating · 5:00 PM – 8:00 PM", label_th: "รอบแรก · 17:00 – 20:00 น.", price: "4,999" },
+              { label_en: "Second seating · 9:00 PM – midnight", label_th: "รอบสอง · 21:00 – เที่ยงคืน", price: "6,999" },
             ],
             note_en: "4-course set menu, local beers and Thai wines",
             note_th: "เซ็ตเมนู 4 คอร์ส เบียร์ท้องถิ่น และไวน์ไทย",
@@ -275,11 +275,12 @@ const CONTENT = {
           {
             name_en: "Japanese Tasting Dinner at Yunami",
             name_th: "ดินเนอร์เทสติ้งเมนูญี่ปุ่น ที่ Yunami",
+            book_url: "https://sevn.ly/xFE5hD68",
             when_en: "December 31, 2026",
             when_th: "31 ธันวาคม 2569",
             rows: [
-              { label_en: "First seating · 5:30 PM – 8:30 PM", label_th: "รอบแรก · 17:30 – 20:30 น.", price: "6,799", regular: "7,899" },
-              { label_en: "Second seating · 9:30 PM – 12:30 AM", label_th: "รอบสอง · 21:30 – 00:30 น.", price: "7,599", regular: "8,899" },
+              { label_en: "First seating · 5:30 PM – 8:30 PM", label_th: "รอบแรก · 17:30 – 20:30 น.", price: "7,899" },
+              { label_en: "Second seating · 9:30 PM – 12:30 AM", label_th: "รอบสอง · 21:30 – 00:30 น.", price: "8,899" },
             ],
             note_en: "6-course set menu including premium seafood funamori with sake pairing",
             note_th: "เซ็ตเมนู 6 คอร์ส รวมซีฟู้ดฟุนาโมริระดับพรีเมียมพร้อมสาเกคู่อาหาร",
@@ -492,13 +493,14 @@ function buildFestive(f) {
       <div class="fest-rows">${e.rows.map(row).join('')}</div>
       ${e.note_en ? `<p class="fest-note">${e.note_en}<span class="th">${e.note_th}</span></p>` : ''}
       <p class="fest-kids">${e.kids_en}<span class="th">${e.kids_th}</span></p>
+      ${e.book_url ? `<a class="fest-book" href="${e.book_url}" target="_blank" rel="noopener">Book Table →<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">จองโต๊ะ</span></a>` : ''}
     </div>`;
-  const group = g => `<div class="fest-group reveal">
+  const group = g => `<div class="fest-group reveal${g.poster ? '' : ' no-poster'}">
       <h3 class="fest-group-title">${g.title_en}<span class="th">${g.title_th}</span></h3>
-      <div class="fest-poster"><img src="${g.poster}" alt="${g.poster_alt}" loading="lazy"></div>
+      ${g.poster ? `<div class="fest-poster"><img src="${g.poster}" alt="${g.poster_alt}" loading="lazy"></div>` : ''}
       <div class="fest-events">${g.events.map(event).join('')}</div>
     </div>`;
-  return `<div class="fest-early reveal">${f.early_en}<span class="th">${f.early_th}</span></div>
+  return `${f.early_en ? `<div class="fest-early reveal">${f.early_en}<span class="th">${f.early_th}</span></div>` : ''}
     ${f.groups.map(group).join('')}
     <div class="fest-reserve reveal"><strong>${f.reserve_en} · ${f.reserve_th}</strong>
       <span><a href="tel:${f.phone.replace('(0)', '').replace(/[^+\d]/g, '')}">${f.phone}</a> · <a href="mailto:${f.email}">${f.email}</a></span>
@@ -506,7 +508,7 @@ function buildFestive(f) {
     </div>
     <div class="fest-cta reveal">
       <a class="rooms-cta-btn" href="${f.landing_url}" target="_blank" rel="noopener">${f.landing_label} →<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">${f.landing_label_th}</span></a>
-      <a class="fest-dl" href="${f.flyer_url}" download>${f.flyer_label} ↓<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">${f.flyer_label_th}</span></a>
+      ${f.flyer_url ? `<a class="fest-dl" href="${f.flyer_url}" download>${f.flyer_label} ↓<span class="th" style="display:inline;opacity:.75;margin-top:0;margin-left:8px">${f.flyer_label_th}</span></a>` : ''}
     </div>`;
 }
 
