@@ -19,7 +19,7 @@ const CONTENT = {
   outlets: [
     {
       id: "yunami",
-      image: "images/yn_hero.jpg",
+      image: "images/yn_interior.jpg",
       image_alt: "Yunami",
       tag_en: "Japanese Coastal Izakaya",
       tag_th: "ร้านอาหารญี่ปุ่นสไตล์อิซากายะ",
