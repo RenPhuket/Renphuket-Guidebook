@@ -67,6 +67,8 @@ const CONTENT = {
       sig_th: "เมนูแนะนำ: เบอร์เกอร์เนื้อวากิวนำเข้า",
       hours_en: "Everyday · 11:00 AM – 11:00 PM",
       hours_th: "ทุกวัน · 11:00 – 23:00",
+      hours2_en: "Happy Hour (Buy 1, Get 1 Free) · Everyday 3:00 PM – 4:00 PM",
+      hours2_th: "แฮปปี้อาวร์ (ซื้อ 1 แถม 1) · ทุกวัน 15:00 – 16:00",
       menu_url: "https://marrstar.box.com/s/vki7qbtsklhu92usuykkegqzxpr2gjws",
       book_url: "https://www.sevenrooms.com/explore/sandboxbeachfrontbareateryhktbr/reservations/create/search?tracking=renphuket-guidebook",
       facebook_url: "https://www.facebook.com/SandBoxBeachfrontBar",
@@ -101,6 +103,8 @@ const CONTENT = {
       sig_th: "ที่ตั้งของ Punch Bowl Ritual",
       hours_en: "Everyday · 12:00 PM – 11:00 PM",
       hours_th: "ทุกวัน · 12:00 – 23:00",
+      hours2_en: "Happy Hour (Buy 1, Get 1 Free) · Everyday 3:00 PM – 4:00 PM & 7:30 PM – 8:30 PM",
+      hours2_th: "แฮปปี้อาวร์ (ซื้อ 1 แถม 1) · ทุกวัน 15:00 – 16:00 และ 19:30 – 20:30",
     },
     {
       id: "doppio",
@@ -293,7 +297,7 @@ const CONTENT = {
   },
 
   // ── ENTERTAINMENT ────────────────────────────────────────────
-  // Schedule from the Entertainment Calendar, 20 – 31 October 2026.
+  // Schedule from the December 2026 Entertainment Calendar (HKTBR - Entertainment Calendar December, 18 November 2026).
   // Each time line shows the English text and, underneath, the Thai text.
 
   entertainment: [
@@ -337,13 +341,12 @@ const CONTENT = {
       id: "duo-band",
       image: "images/ent-duo-band.jpg",
       image_alt: "Two musicians playing bass and electric guitars",
-      tag_en: "Loca Vore · Sand Box · Beach Lawn",
+      tag_en: "Loca Vore · Sand Box",
       name_en: "Duo Band",
       name_th: "วงดนตรีดูโอ",
       times: [
         { en: "Wednesday & Saturday · 7:15 PM – 10:00 PM · Loca Vore", th: "วันพุธและวันเสาร์ · 19:15 – 22:00 · Loca Vore" },
-        { en: "Tuesday & Thursday · 7:15 PM – 10:00 PM · Sand Box", th: "วันอังคารและวันพฤหัสบดี · 19:15 – 22:00 · Sand Box" },
-        { en: "Friday · 7:15 PM – 10:00 PM · Beach Lawn", th: "วันศุกร์ · 19:15 – 22:00 · Beach Lawn" },
+        { en: "Tuesday, Thursday & Friday · 7:15 PM – 10:00 PM · Sand Box", th: "วันอังคาร วันพฤหัสบดี และวันศุกร์ · 19:15 – 22:00 · Sand Box" },
       ],
     },
   ],
